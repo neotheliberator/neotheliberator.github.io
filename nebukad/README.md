@@ -1,3 +1,11 @@
+## Aktueller dokumentierter Stand
+
+Stand 10.12.2026: Maßgeblicher Branch ist `main`, Quellen unter `nebukad/`.
+Das [Arbeits- und Revisionspapier](../docs/ARBEITS_UND_REVISIONSPAPIER.md)
+führt aktuelle Entscheidungen, Datenschutzfassungen und Veröffentlichungsnachweise.
+Die folgende ältere Vorschau-Beschreibung ist historisch und bestätigt
+nicht den heutigen Stand der öffentlichen Website.
+
 # Nebukad International — Website preview
 
 Responsive static implementation of the approved Figma direction.
