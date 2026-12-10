@@ -14,11 +14,11 @@ Website-Quellen: `nebukad/` · Veröffentlichung: IONOS über SFTP
 - Öffentliche URLs:
   [Deutsch](https://nebukad-international.com/boat-legacy-privacy.html) und
   [Englisch](https://nebukad-international.com/boat-legacy-privacy.en.html).
-- Die heute gelesenen Seiten tragen den Stand **08.10.2026**. Beide nennen
-  lokale Spots/Gruppen und Google Maps; der optionale Google-Drive-Abgleich
-  fehlt. Diese Ausgangsfassung wurde vor der Änderung in Git gesichert;
-  der neue Stand 10.12.2026 ist seit 14:49 MEZ öffentlich. Ergänzung der
-  technischen Sync-Metadaten als Fassung 1.1 vorbereitet.
+- **Maßgeblich ist die veröffentlichte Datenschutzfassung vom 10.12.2026**
+  einschließlich der Sync-Metadaten, seit **15:03 MEZ** öffentlich bestätigt.
+  Die vorherige Fassung vom 08.10.2026 und die erste Drive-Fassung 1.0 sind
+  anhand Archiv und Git-Historie nachvollziehbar.
+  [Maßgeblicher Änderungs-/Veröffentlichungsnachweis, Fassung 1.2](reports/nebukad/BOAT_LEGACY_DRIVE_PRIVACY_2026-12-10.md).
 - Die Dateien fehlten auf `main` unter `nebukad/`. Rekursiver Dateibaum,
   verwandte Datenschutzdateien, Pfadhistorie und alle Branches geprüft;
   nur `main` vorhanden, keine ältere Git-Fassung dieser Boat-Seiten gefunden.
@@ -26,9 +26,10 @@ Website-Quellen: `nebukad/` · Veröffentlichung: IONOS über SFTP
 - Grundlage der Erstübernahme ist die öffentliche HTML-Darstellung beider
   Seiten. Browser-Markierung entfernt und HTML-Doctype ergänzt; keine
   fremden Texte oder neuen Datenverarbeitungen ergänzt. Die exakten bisherigen
-  Serverbytes werden vor Veröffentlichung vom vorhandenen SFTP-Ablauf gesichert.
-- Neue Datenschutzfassung **10.12.2026** mit freiwilligem Drive-Abgleich veröffentlicht;
-  zusätzliche Erläuterung der Installationskennung und Gerätemetadaten vorbereitet.
+  Serverbytes wurden vor Veröffentlichung vom vorhandenen SFTP-Ablauf gesichert
+  und liegen im verifizierten Archiv unter `docs/reports/nebukad/archive/`.
+- Neue Datenschutzfassung **10.12.2026** mit freiwilligem Drive-Abgleich,
+  Installationskennung und Gerätemetadaten veröffentlicht.
   Nur benannte, im Spot Manager gespeicherte Gruppen synchronisieren;
   freiwillige Google-Verbindung, privater App-Datenbereich, präzise Angaben
   zu Daten, Konto, Tokens, Offline-Nachholung, Trennen und Löschen.
@@ -48,9 +49,18 @@ Website-Quellen: `nebukad/` · Veröffentlichung: IONOS über SFTP
 | --- | --- |
 | Bestehende öffentliche DE-/EN-Texte | Vollständig gelesen; Stand 08.10.2026 übernommen |
 | Repo-Zuordnung | Am 10.12.2026 vom Nutzer bestätigt |
-| Drive-Ergänzung DE/EN | 10.12.2026 / 1.0 seit 14:49 MEZ öffentlich; 1.1 mit Sync-Metadaten vorbereitet |
-| FTP/SFTP-Zugang | [48560527316](https://github.com/neotheliberator/neotheliberator.github.io/actions/runs/48560527316) erfolgreich; Sicherung und HTTPS-Bytevergleich bestätigt |
-| Maßgeblicher Nachweis | [Änderungs-/Prüfnachweis, Fassung 1.1](reports/nebukad/BOAT_LEGACY_DRIVE_PRIVACY_2026-12-10.md); erneute Veröffentlichung der Metadatenergänzung offen |
+| Drive-Ergänzung DE/EN | Endgültige Fassung einschließlich Sync-Metadaten seit 15:03 MEZ öffentlich |
+| FTP/SFTP-Zugang | [48563190497](https://github.com/neotheliberator/neotheliberator.github.io/actions/runs/48563190497) erfolgreich; Sicherung und HTTPS-Bytevergleich beider endgültigen Dateien bestätigt |
+| Maßgeblicher Nachweis | [Änderungs-/Prüfnachweis, Fassung 1.2](reports/nebukad/BOAT_LEGACY_DRIVE_PRIVACY_2026-12-10.md); Veröffentlichung abgeschlossen |
+
+## Revision 10.12.2026 – Endgültige Datenschutzhinweise veröffentlicht
+
+SFTP-Lauf 48563190497, Quelle `f465e773`, erfolgreich. Beide endgültigen
+HTML-Dateien öffentlich bytegleich zur geprüften Fassung, Datum und
+Installationskennung/Gerätemodell in DE/EN im Browser bestätigt.
+Nur die beiden beauftragten Dateien veröffentlicht; frühere Fassungen in
+Git und verifiziertem Archiv erhalten. Keine App-Binärdatei verändert.
+[Maßgeblicher Nachweis, Fassung 1.2](reports/nebukad/BOAT_LEGACY_DRIVE_PRIVACY_2026-12-10.md).
 
 ## Revision 10.12.2026 – Datenschutz erstmals aktualisiert veröffentlicht, Metadaten präzisiert
 

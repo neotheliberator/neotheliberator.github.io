@@ -1,6 +1,6 @@
 # ND Boat Legacy – Datenschutzhinweise mit optionalem Google Drive
 
-Stand: **10.12.2026** · Fassung **1.1** · technische Sync-Metadaten ergänzt
+Stand: **10.12.2026** · Fassung **1.2** · Veröffentlichung vollständig bestätigt
 
 ## Umfang und Zuordnung
 
@@ -80,11 +80,20 @@ Exakte frühere öffentliche Serverdateien dauerhaft zugeordnet:
 Die CI-Sicherung läuft am 09.01.2027 ab; diese Git-Fassungen bleiben erhalten.
 Neue öffentliche Texte zusätzlich im Browser mit Abschnitt 6 DE/EN bestätigt.
 
-**Fassung 1.1 mit expliziten Sync-Metadaten ist vorbereitet; deren erneute
-Veröffentlichung noch ausstehend.**
-Vorhandenen Workflow `.github/workflows/nebukad-ionos.yml` auf `main`
-mit exakt `boat-legacy-privacy.html boat-legacy-privacy.en.html` ausführen.
-SFTP-Hostprüfung und geschütztes Environment bleiben erhalten. Sicherung
-wird vor Übertragung als Workflow-Artefakt gespeichert; nur ausgewählte
-Dateien übertragen und anschließend über HTTPS bytegleich prüfen.
-Lauf, Sicherungsartefakt und öffentlicher Sichtbefund nach Abschluss ergänzen.
+**Endgültige Fassung einschließlich Sync-Metadaten am 10.12.2026 um
+15:03 MEZ öffentlich bestätigt.**
+[Workflow 48563190497](https://github.com/neotheliberator/neotheliberator.github.io/actions/runs/48563190497),
+Quelle [`f465e773`](https://github.com/neotheliberator/neotheliberator.github.io/commit/f465e773ad6c4ada5d0837852fce32049122b20d),
+Job `149210769447`: sämtliche Schritte erfolgreich.
+Nur `boat-legacy-privacy.html boat-legacy-privacy.en.html` übertragen;
+SFTP-Identität, vorherige Sicherung und HTTPS-Bytevergleich erfolgreich.
+Beide veröffentlichten Prüfsummen entsprechen exakt der Tabelle oben.
+Abschnitt 6, Datum 10.12.2026 und Installationskennung/Gerätemodell zusätzlich
+in beiden Sprachfassungen im Browser bestätigt.
+
+Sicherung der vorherigen Fassung 1.0:
+[Artefakt 16413353035](https://github.com/neotheliberator/neotheliberator.github.io/actions/runs/48563190497/artifacts/16413353035),
+ZIP-SHA-256 `aa16169e3766fd857ae25a2d23bcb628d315438130feb513f50caefbfa8c5704`.
+Die Fassung 1.0 bleibt außerdem unverändert im Git-Quellstand `9b4360d5`
+erhalten; Fassung 1.1 ersetzt sie um die ausdrücklich genannten Sync-Metadaten.
+Die Berichtsrevision 1.2 bestätigt die Veröffentlichung dieser HTML-Fassung.
