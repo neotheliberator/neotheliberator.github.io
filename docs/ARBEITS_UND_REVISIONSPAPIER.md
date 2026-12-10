@@ -16,7 +16,8 @@ Website-Quellen: `nebukad/` · Veröffentlichung: IONOS über SFTP
   [Englisch](https://nebukad-international.com/boat-legacy-privacy.en.html).
 - Die heute gelesenen Seiten tragen den Stand **08.10.2026**. Beide nennen
   lokale Spots/Gruppen und Google Maps; der optionale Google-Drive-Abgleich
-  fehlt. Diese Fassung ist zunächst unverändert inhaltlich übernommen.
+  fehlt. Diese Ausgangsfassung wurde vor der Änderung in Git gesichert;
+  der neue Stand 10.12.2026 ist im Repository vorbereitet, noch nicht veröffentlicht.
 - Die Dateien fehlten auf `main` unter `nebukad/`. Rekursiver Dateibaum,
   verwandte Datenschutzdateien, Pfadhistorie und alle Branches geprüft;
   nur `main` vorhanden, keine ältere Git-Fassung dieser Boat-Seiten gefunden.
@@ -25,7 +26,8 @@ Website-Quellen: `nebukad/` · Veröffentlichung: IONOS über SFTP
   Seiten. Browser-Markierung entfernt und HTML-Doctype ergänzt; keine
   fremden Texte oder neuen Datenverarbeitungen ergänzt. Die exakten bisherigen
   Serverbytes werden vor Veröffentlichung vom vorhandenen SFTP-Ablauf gesichert.
-- Geplant: nur benannte, im Spot Manager gespeicherte Gruppen synchronisieren;
+- Neue Datenschutzfassung **10.12.2026** mit freiwilligem Drive-Abgleich vorbereitet.
+  Nur benannte, im Spot Manager gespeicherte Gruppen synchronisieren;
   freiwillige Google-Verbindung, privater App-Datenbereich, präzise Angaben
   zu Daten, Konto, Tokens, Offline-Nachholung, Trennen und Löschen.
   Die App-Implementierung liegt im eigenständigen
@@ -44,9 +46,19 @@ Website-Quellen: `nebukad/` · Veröffentlichung: IONOS über SFTP
 | --- | --- |
 | Bestehende öffentliche DE-/EN-Texte | Vollständig gelesen; Stand 08.10.2026 übernommen |
 | Repo-Zuordnung | Am 10.12.2026 vom Nutzer bestätigt |
-| Drive-Ergänzung DE/EN | Vorbereitung; noch nicht veröffentlicht |
+| Drive-Ergänzung DE/EN | Fassung 10.12.2026 vorbereitet, HTML geprüft; Veröffentlichung ausstehend |
 | FTP/SFTP-Zugang | Bestehender GitHub-Workflow; heutiger Lauf noch ausstehend |
 | Öffentliche Fassung / Nachweis | Erst nach erfolgreichem SFTP- und HTTPS-Abgleich bestätigen |
+
+## Revision 10.12.2026 – Optionale Drive-Synchronisierung in DE/EN ergänzt
+
+Abschnitt 6 ergänzt, Zusammenfassung und Kontoverwendung angepasst, Datum
+beider Fassungen auf 10.12.2026 gesetzt. Bestehende Maps-/Bluetooth-/Diagnose-
+und Rechtsinformationen erhalten. HTML-Struktur, Sprache, Datum, Nummerierung,
+Sprachlinks und erwartete Inhalte einmalig geprüft. Veröffentlichung nur der
+zwei ausgewählten Dateien über vorhandenen SFTP-Ablauf als nächster Schritt.
+
+Maßgeblich: [Änderungs-/Prüfnachweis, Fassung 1.0](reports/nebukad/BOAT_LEGACY_DRIVE_PRIVACY_2026-12-10.md).
 
 ## Revision 10.12.2026 – Datenschutzseiten erstmals im Website-Repo gesichert
 
