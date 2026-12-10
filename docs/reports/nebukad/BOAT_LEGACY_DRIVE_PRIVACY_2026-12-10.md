@@ -1,6 +1,6 @@
 # ND Boat Legacy – Datenschutzhinweise mit optionalem Google Drive
 
-Stand: **10.12.2026** · Fassung **1.0** · Veröffentlichung vorbereitet
+Stand: **10.12.2026** · Fassung **1.1** · technische Sync-Metadaten ergänzt
 
 ## Umfang und Zuordnung
 
@@ -43,6 +43,15 @@ Neue Fassung **10.12.2026** in beiden Sprachen:
 - Vorhandene Bluetooth-/Maps-/Diagnose-/Kontakt- und Rechteabschnitte erhalten;
   nachfolgende Überschriften 7–10, vorhandene Abschnitt-5-Verweise unverändert.
 
+### Ergänzung nach vollständigem Datenflussabgleich
+
+`src/cloud/model.ts` (`CloudRevision.actor/device`) überträgt zusätzlich
+eine zufällige Installationskennung und Gerätehersteller/-modell mit den
+unveränderlichen Gruppenrevisionen. Diese tatsächlichen Sync-Metadaten in
+beiden öffentlichen Fassungen ausdrücklich ergänzt. Die Play-Datensicherheit
+berücksichtigt dadurch längerfristig gespeicherte Geräte-/App-Kennungen.
+Die übrigen Inhalte der Fassung 1.0 bleiben erhalten.
+
 ## Prüfung und Soll-Prüfsummen
 
 Einmalige Prüfung der fertigen HTML-Dateien: UTF-8, gültig geschachtelte
@@ -52,12 +61,27 @@ Skripte oder Browser-Markierungen. Bestehende Gestaltung beibehalten.
 
 | Datei | Bytes | SHA-256 |
 | --- | ---: | --- |
-| boat-legacy-privacy.html | 18.871 | `2777649c4979a9fab1b33f0f5f1a168c109e6a289e47cd84de5cb5d108f2ea94` |
-| boat-legacy-privacy.en.html | 15.986 | `74b3644f4c2f9e82a622c8435281655d7149bf7b14df0adc6391c4bdc233a807` |
+| boat-legacy-privacy.html | 19.230 | `90aca513fa767b39df1db1187a8702cdeb1bcb1db8cf03184eea0dc420a5467a` |
+| boat-legacy-privacy.en.html | 16.296 | `205f8cbc0c52b62c5d8aff8eafda6c1b7829c3290c4057cec17160c82a0b0967` |
 
 ## Veröffentlichungsstatus
 
-**Vorbereitet, noch nicht als öffentlich aktualisiert bestätigt.**
+Fassung 1.0 wurde am 10.12.2026 um **14:49 MEZ** erfolgreich veröffentlicht:
+[Workflow 48560527316](https://github.com/neotheliberator/neotheliberator.github.io/actions/runs/48560527316),
+Quelle `9b4360d5`. SFTP/Hostprüfung, Sicherung und bytegleicher öffentlicher
+HTTPS-Abgleich beider Dateien erfolgreich. Backup-Artefakt
+[16412032011](https://github.com/neotheliberator/neotheliberator.github.io/actions/runs/48560527316/artifacts/16412032011),
+ZIP-SHA-256 `9ae0c072904af50a26d39dfed2321d18d3bd2db53d7cfd9a4a8e9a664068df77`.
+Archiv geladen, ZIP-Prüfsumme und beide bisherigen Datei-Prüfsummen geprüft.
+Exakte frühere öffentliche Serverdateien dauerhaft zugeordnet:
+[DE, Stand 08.10.2026](archive/2026-10-08/boat-legacy-privacy.html),
+[EN, Stand 08.10.2026](archive/2026-10-08/boat-legacy-privacy.en.html) und
+[Übertragungsmanifest](archive/INITIAL_PRIVACY_DEPLOYMENT_MANIFEST_2026-12-10.json).
+Die CI-Sicherung läuft am 09.01.2027 ab; diese Git-Fassungen bleiben erhalten.
+Neue öffentliche Texte zusätzlich im Browser mit Abschnitt 6 DE/EN bestätigt.
+
+**Fassung 1.1 mit expliziten Sync-Metadaten ist vorbereitet; deren erneute
+Veröffentlichung noch ausstehend.**
 Vorhandenen Workflow `.github/workflows/nebukad-ionos.yml` auf `main`
 mit exakt `boat-legacy-privacy.html boat-legacy-privacy.en.html` ausführen.
 SFTP-Hostprüfung und geschütztes Environment bleiben erhalten. Sicherung
